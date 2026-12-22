@@ -1,1 +1,253 @@
 
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Christmas for My Princess ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #17090d;
+  color: #fff8ee;
+  font-family: Georgia, serif;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.hero {
+  min-height: 100vh;
+  padding: 65px 20px;
+  background:
+    radial-gradient(circle at top, #79303b 0%, transparent 55%),
+    linear-gradient(145deg, #17090d, #3b101c, #10080c);
+  position: relative;
+  overflow: hidden;
+}
+
+.small {
+  color: #e8c98c;
+  letter-spacing: 4px;
+  font-size: 12px;
+}
+
+h1 {
+  font-size: clamp(34px, 9vw, 55px);
+  color: #f4d69a;
+  margin: 28px 0 12px;
+}
+
+.subtitle {
+  font-size: 17px;
+  color: #f5e5dc;
+}
+
+.crown {
+  font-size: 42px;
+  margin: 20px;
+}
+
+.gallery {
+  max-width: 650px;
+  margin: 45px auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 310px;
+  object-fit: cover;
+  border: 2px solid #c9a76b;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px #0008;
+  animation: appear 2s ease;
+}
+
+@keyframes appear {
+  from {opacity: 0; transform: translateY(20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+.message {
+  max-width: 620px;
+  margin: 35px auto;
+  padding: 30px 22px;
+  background: #ffffff0c;
+  border: 1px solid #c9a76b;
+  border-radius: 18px;
+  line-height: 1.9;
+  font-size: 17px;
+}
+
+.message h2 {
+  color: #f4d69a;
+  font-size: 25px;
+}
+
+.gold {
+  color: #f4d69a;
+  font-weight: bold;
+  font-size: 21px;
+}
+
+button {
+  background: linear-gradient(135deg, #d6b477, #9e713a);
+  color: #240d12;
+  border: none;
+  padding: 16px 27px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 20px;
+}
+
+#surprise {
+  display: none;
+  color: #f4d69a;
+  font-size: 23px;
+  line-height: 1.8;
+  padding: 20px;
+  animation: appear 1.5s ease;
+}
+
+footer {
+  padding: 30px 15px;
+  color: #d9bd91;
+  font-size: 14px;
+}
+
+.snow {
+  position: fixed;
+  top: -15px;
+  color: white;
+  pointer-events: none;
+  z-index: 5;
+  animation: fall linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh);
+    opacity: 0;
+  }
+}
+
+@media(max-width: 480px) {
+  .gallery img {
+    height: 230px;
+  }
+  .message {
+    font-size: 15px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+  <div class="small">UN NOËL • UN AMOUR • UN CADEAU</div>
+
+  <div class="crown">👑</div>
+
+  <h1>Merry Christmas<br>Ma Princesse</h1>
+
+  <p class="subtitle">
+    Une petite surprise rien que pour toi ❤️
+  </p>
+
+  <div class="gallery">
+    <img src="photo1.jpg" alt="Un joli souvenir">
+    <img src="photo2.jpg" alt="Un autre joli souvenir">
+  </div>
+
+  <div class="message">
+
+    <h2>🎄❤️ Ma princesse</h2>
+
+    À l’approche de Noël je réalise que je n’ai même pas besoin de faire une longue liste de cadeaux car le plus beau que la vie ait pu m’offrir c’est toi
+
+    <br><br>
+
+    Tu es cette merveille que je n’aurais jamais pu trouver sous un sapin ce cadeau précieux que je remercie Dieu d’avoir placé sur mon chemin
+
+    <br><br>
+
+    Consommation élevée de bisous et de câlins 😂
+
+    <br><br>
+
+    Seul petit défaut le modèle est tellement précieux qu’il faut le traiter comme une véritable princesse
+
+    <br><br>
+
+    Mais bon quand on aime on ne compte pas ❤️👸
+
+    <br><br>
+
+    Cette année mon plus beau Noël porte ton nom
+
+    <br><br>
+
+    Et si je devais faire un seul vœu ce serait de continuer à te voir sourire de prendre soin de toi et de t’aimer encore plus chaque jour
+
+    <br><br>
+
+    <div class="gold">
+      Tu es mon plus beau cadeau<br>
+      ma princesse ❤️👑
+    </div>
+
+  </div>
+
+  <button onclick="openGift()">
+    🎁 Ouvre ton petit cadeau
+  </button>
+
+  <div id="surprise">
+    Joyeux Noël mon bébé ❤️<br>
+    Je t'aime ma princesse 👑<br>
+    Que Dieu veille toujours sur toi
+  </div>
+
+  <footer>
+    Fait avec amour, spécialement pour toi ❤️<br>
+    Christmas 2026 🎄
+  </footer>
+
+</section>
+
+<script>
+function openGift() {
+  document.getElementById("surprise").style.display = "block";
+}
+
+function snow() {
+  const flake = document.createElement("div");
+  flake.className = "snow";
+  flake.innerHTML = "❄";
+
+  flake.style.left = Math.random() * 100 + "vw";
+  flake.style.fontSize = (10 + Math.random() * 15) + "px";
+  flake.style.animationDuration = (4 + Math.random() * 5) + "s";
+
+  document.body.appendChild(flake);
+
+  setTimeout(() => flake.remove(), 9000);
+}
+
+setInterval(snow, 350);
+</script>
+
+</body>
+</html>
+
