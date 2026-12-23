@@ -248,6 +248,61 @@ function snow() {
 setInterval(snow, 350);
 </script>
 
+<div class="love-counter">
+  <h2>❤️ Notre histoire d'amour ❤️</h2>
+  <p>Depuis le 12 août 2026</p>
+  <div id="loveTimer">
+    <span id="days">0</span> jours
+    <span id="hours">0</span> heures
+    <span id="minutes">0</span> minutes
+    <span id="seconds">0</span> secondes
+  </div>
+  <p>Chaque seconde avec toi est un cadeau ❤️</p>
+</div>
+
+<style>
+.love-counter {
+  text-align: center;
+  color: white;
+  background: rgba(65, 15, 35, 0.8);
+  padding: 20px;
+  margin: 25px auto;
+  border-radius: 20px;
+  max-width: 500px;
+}
+.love-counter h2 {
+  color: #ffd98b;
+}
+#loveTimer {
+  font-size: 18px;
+  line-height: 2;
+  font-weight: bold;
+}
+</style>
+
+<script>
+function updateLoveTimer() {
+  const start = new Date(2026, 7, 12, 0, 0, 0);
+  const now = new Date();
+  let diff = now - start;
+
+  if (diff < 0) diff = 0;
+
+  const days = Math.floor(diff / 86400000);
+  const hours = Math.floor((diff % 86400000) / 3600000);
+  const minutes = Math.floor((diff % 3600000) / 60000);
+  const seconds = Math.floor((diff % 60000) / 1000);
+
+  document.getElementById("days").textContent = days;
+  document.getElementById("hours").textContent = hours;
+  document.getElementById("minutes").textContent = minutes;
+  document.getElementById("seconds").textContent = seconds;
+}
+
+updateLoveTimer();
+setInterval(updateLoveTimer, 1000);
+</script>
+
 </body>
 </html>
 
